@@ -51,7 +51,7 @@ int main() {
 
 TCP/IP kapcsolatot teremt a program és az Imagine között.
 
-Örökíti a `LogoClient` osztályt, így a kommunikáció használati módja (konstruktorok, függvények) ugyanaz.
+Örökíti a [LogoClient](https://github.com/Qkrisi/LogoAPI/wiki/C--#logoclient-oszt%C3%A1ly) osztályt, így a kommunikáció használati módja (konstruktorok, függvények) ugyanaz.
 
 ****
 

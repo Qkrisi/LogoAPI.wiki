@@ -12,6 +12,8 @@ Importálás (`#include "CLogo++.hpp"`) után implementáljuk az alábbi függv�
 - `LogoRead_CXX`: Adat olvasása (fogadása)
 - `LogoWrite_CXX`: Adat (üzenet) írása (küldése)
 
+Ez a lépés kihagyható, ha használjuk a [SocketLogoClient](https://github.com/Qkrisi/LogoAPI/wiki/SocketKliens) osztályt!
+
 A kapcsolat létrehozásához használjuk a `LogoClient` osztályt!
 
 Az alábbi példa létrehoz egy klienst, kiad egy `elõre 50` utasítást a lap1-en lévő teknőcnek, majd 10 másodperc múlva bezárja a kapcsolatot (közben pedig kiír minden esetleges üzenetet a szervertől).
