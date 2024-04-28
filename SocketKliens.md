@@ -20,7 +20,7 @@ Az alábbi példa létrehoz egy klienst, kiad egy `elõre 50` utasítást a lap1
 #include "Clients/SocketLogoClient.hpp"
 
 void OnMessage(LogoClient* client, const String& sender, MessageTypeReceive messageType, const String& message) {
-    std::cout << '[' << sender << "] (" << messageType << ") " << message << std::endl;
+    std::cout << '[' << sender << "] " << message << std::endl;
     client->SendMessage(SND_MESSAGE, "[ACK] " + message, sender);
 }
 
