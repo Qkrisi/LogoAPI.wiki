@@ -49,10 +49,10 @@ int main(void)
 		logo_update(&logoData);
 		elapsed = (clock() - start) / CLOCKS_PER_SEC;
 	}
+
+	/*TCP kapcsolat bezárása*/
 	
 	logo_free(&logoData);
-	
-	/*TCP kapcsolat bezárása*/
 	return 0;
 }
 ```
