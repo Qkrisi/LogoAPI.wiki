@@ -1,6 +1,6 @@
 # SocketKliens (C++)
 
-A `SocketLogoClient` osztály [C socketet](https://man7.org/linux/man-pages/man2/socket.2.html) használva létesít kapcsolatot a szerverrel, így azt nem kell nekünk létrehozni manuálisan.
+A `SocketLogoClient` osztály [Unix socketet](https://man7.org/linux/man-pages/man2/socket.2.html) használva létesít kapcsolatot a szerverrel, így azt nem kell nekünk létrehozni manuálisan.
 
 A szükséges C++ könyvtárak mellé töltsük le az alábbi fájlokat:
 
