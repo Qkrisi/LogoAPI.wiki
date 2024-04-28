@@ -8,4 +8,4 @@ Ezen a wiki oldalon található a LogoApi dokumentációja különböző program
 | C                  | [Link](https://github.com/Qkrisi/LogoAPI/wiki/C)         | Tetszőleges (felhasználó implementálja)                 |
 | C++                | [Link](https://github.com/Qkrisi/LogoAPI/wiki/C--)         | Tetszőleges*                                            |
 
-\* C++ nyelvhez elérhető egy kiegészítő könyvtár, [SocketLogoClient](https://github.com/Qkrisi/LogoAPI/wiki/SocketKliens), amely implementálja a kapcsolatot [socket.h] segítségével.
+\* C++ nyelvhez elérhető egy kiegészítő osztály, [SocketLogoClient](https://github.com/Qkrisi/LogoAPI/wiki/SocketKliens), amely implementálja a kapcsolatot [socket.h] segítségével.
