@@ -33,7 +33,7 @@ void OnMessage(LogoClient* client, const String& sender, MessageTypeReceive mess
 	client->SendMessage(SND_MESSAGE, "[ACK] " + message, sender);
 }
 
-int main(void)
+int main()
 {
 	/*TCP kapcsolat létrehozása*/
 
