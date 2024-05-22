@@ -4,7 +4,7 @@ A `SocketLogoClient` osztály [Unix socketet](https://man7.org/linux/man-pages/m
 
 \* Winsock (Windows rendszerhez) használatához definiáljuk a `WINSOCK` előfordító szimbólumot!
 
-A szükséges C++ könyvtárak mellé töltsük le az alábbi fájlokat:
+A [szükséges C++ könyvtárak](https://github.com/Qkrisi/LogoAPI/wiki/C--) mellé töltsük le az alábbi fájlokat:
 
 - [Clients/SocketLogoClient.hpp](https://github.com/Qkrisi/LogoAPI/blob/master/C/src/Clients/SocketLogoClient.hpp)
 - [Clients/SocketLogoClient.cpp](https://github.com/Qkrisi/LogoAPI/blob/master/C/src/Clients/SocketLogoClient.cpp)

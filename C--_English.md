@@ -12,7 +12,7 @@ In your source file implement the following functions based on your TCP client o
 - `LogoRead_CXX`: Receive message
 - `LogoWrite_CXX`: Send message
 
-The above step can be skipped, if we use the SocketLogoClient class.
+The above step can be skipped, if we use the [SocketLogoClient](https://github.com/Qkrisi/LogoAPI/wiki/SocketClient_English) class.
 
 To manage the connection, let's create an instance of the `LogoClient` class.
 

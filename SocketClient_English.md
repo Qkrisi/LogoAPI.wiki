@@ -4,7 +4,7 @@ The `SocketLogoClient` class uses [Unix socket](https://man7.org/linux/man-pages
 
 \* To use Winsock, define the `WINSOCK` preprocessor symbol!
 
-Alongside the required files for the LogoApi C++ library, also download the following files into a folder called Clients:
+Alongside the required files for the [LogoApi C++ library](https://github.com/Qkrisi/LogoAPI/wiki/C--_English), also download the following files into a folder called Clients:
 
 - [Clients/SocketLogoClient.hpp](https://github.com/Qkrisi/LogoAPI/blob/master/C/src/Clients/SocketLogoClient.hpp)
 - [Clients/SocketLogoClient.cpp](https://github.com/Qkrisi/LogoAPI/blob/master/C/src/Clients/SocketLogoClient.cpp)
