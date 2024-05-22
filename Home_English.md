@@ -1,4 +1,6 @@
-# LogoApi wiki
+# LogoApi wiki (English)
+
+A magyar wiki [itt](https://github.com/Qkrisi/LogoAPI/wiki/) található.
 
 On this wiki page you can find the documentation of the LogoAPi for the dollowing programming languages:
 

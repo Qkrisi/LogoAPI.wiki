@@ -1,4 +1,6 @@
-# LogoApi wiki
+# LogoApi wiki (Magyar)
+
+The english version of the wiki can be found [here](https://github.com/Qkrisi/LogoAPI/wiki/Home_English).
 
 Ezen a wiki oldalon található a LogoApi dokumentációja különböző programozási nyelvekhez:
 
