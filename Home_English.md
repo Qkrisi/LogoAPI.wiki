@@ -1,0 +1,11 @@
+# LogoApi wiki
+
+On this wiki page you can find the documentation of the LogoAPi for the dollowing programming languages:
+
+| Programming language | Documentation | Library used for the connection                          |
+|--------------------|--------------|---------------------------------------------------------|
+| Python             | [Link](https://github.com/Qkrisi/LogoAPI/wiki/Python)         | [socket](https://docs.python.org/3/library/socket.html) |
+| C                  | [Link](https://github.com/Qkrisi/LogoAPI/wiki/C)         | Any (user implements it)                 |
+| C++                | [Link](https://github.com/Qkrisi/LogoAPI/wiki/C--)         | Any*                                            |
+
+\* For C++, there is an extension class available, SocketLogoClient, which implements the connection using [Unix socket](https://man7.org/linux/man-pages/man2/socket.2.html) for Linux and [Winsock](https://learn.microsoft.com/en-us/windows/win32/winsock/windows-sockets-start-page-2) for Windows systems.

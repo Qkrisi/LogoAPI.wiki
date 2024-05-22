@@ -1,6 +1,6 @@
 # LogoApi használata C++ nyelven
 
-A C könyvtár használatához töltsük le az alábbi fájlokat:
+A C++ könyvtár használatához töltsük le az alábbi fájlokat:
 
 - [CLogo.h](https://github.com/Qkrisi/LogoAPI/blob/master/C/src/CLogo.h)
 - [CLogo.c](https://github.com/Qkrisi/LogoAPI/blob/master/C/src/CLogo.c)
@@ -109,7 +109,7 @@ TCP üzenet küldése
 
 ## String osztály
 
-Arduino használata esetén [String](https://www.arduino.cc/reference/en/language/variables/data-types/stringobject/), különben [std::string](https://cplusplus.com/reference/string/string/)
+Arduino használata esetén (az `ARDUINO` szimbólum definiálva van) [String](https://www.arduino.cc/reference/en/language/variables/data-types/stringobject/), különben [std::string](https://cplusplus.com/reference/string/string/)
 
 ## LogoClient osztály
 
@@ -226,6 +226,7 @@ Kliensek neveinek lekérdezése a szervertől
 ```cpp
 void LogoClient::Update();
 ```
+
 Új üzenetek lekérdezése és feldolgozása - rendszeres meghívást igényel
 
 ****

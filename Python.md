@@ -23,7 +23,7 @@ time.sleep(10)
 client.disconnect()
 ```
 
-# API referencia
+# API Referencia
 
 ## LogoClient osztály
 
@@ -130,7 +130,7 @@ Felhasználó által megadott procedúrarocedúra, ami akkor van meghívva, ha v
 Visszatérési érték: `None`
 
 
-**Paraméterek**:
+**Paraméterek:**:
 
 | Név (minta) | Típus       | Leírás           |
 |-------------|-------------|------------------|

@@ -10,7 +10,7 @@ Importálás (`#include "CLogo.h"`) után implementáljuk az alábbi függvénye
 - `LogoRead_C`: Adat olvasása (fogadása)
 - `LogoWrite_C`: Adat (üzenet) írása (küldése)
 
-A kapcsolat létrehozásához használjuk a `LogoData` struktúrát (`create_logo_data()`)!
+A kapcsolat létrehozásához használjuk a `LogoData` struktúrát (`create_logo_data`)!
 
 Az alábbi példa létrehoz egy klienst, kiad egy `elõre 50` utasítást a lap1-en lévő teknőcnek, majd 10 másodperc múlva bezárja a kapcsolatot (közben pedig kiír minden esetleges üzenetet a szervertől).
 
@@ -288,7 +288,7 @@ void logo_send_message_single(LogoData* logoData, MessageTypeSend messageType, c
 | logoData    | `LogoData*`               | LogoData referencia                                          |
 | messageType | `MessageTypeSend` (`int`) | Az üzenet típusa (`MessageTypeSend` enumeráció egyik értéke) |
 | message     | `const char*`             | Az üzenet tartalma (null végződés)                           |
-| client      | `const char**`            | A címzett kliens neve (a nevek null végződés)                |
+| client      | `const char**`            | A címzett kliens neve (null végződés)                |
 
 ****
 
