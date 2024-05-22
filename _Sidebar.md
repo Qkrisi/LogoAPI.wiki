@@ -12,4 +12,4 @@
 * [Python](https://github.com/Qkrisi/LogoAPI/wiki/Python_English)
 * [C](https://github.com/Qkrisi/LogoAPI/wiki/C_English)
 * [C++](https://github.com/Qkrisi/LogoAPI/wiki/C--_English)
-    * [Socket Cliens](https://github.com/Qkrisi/LogoAPI/wiki/SocketClient_English)
+    * [Socket Client](https://github.com/Qkrisi/LogoAPI/wiki/SocketClient_English)
