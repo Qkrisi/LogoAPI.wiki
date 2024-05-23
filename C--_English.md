@@ -286,8 +286,8 @@ Enumeration representing the types of outgoing messages
 | SND_MESSAGE       | 0x57        | Standard message (calls the `onReceive` event of the Net object)                                       |
 | SND_COMMAND       | 0x52        | Command to execute (receives an error messages, if `RunEnabled` is not checked on the Net object) |
 | SND_RESULT        | 0x4C        | Return value of a function (equivalent of the `output` command in Imagine)                                    |
-| SND_JOIN          | 0x61        | Request to join (use the `logo_join` procedure!)                                            |
-| SND_QUERY_CLIENTS | 0x55        | Query the names of the connected clients (use the `logo_update_clients` procedure!)                          |
+| SND_JOIN          | 0x61        | Request to join (use the `LogoClient::Join` procedure!)                                            |
+| SND_QUERY_CLIENTS | 0x55        | Query the names of the connected clients (use the `LogoClient::UpdateClients` procedure!)                          |
 
 ### MessageTypeReceive
 
