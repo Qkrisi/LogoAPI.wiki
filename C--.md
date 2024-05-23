@@ -287,8 +287,8 @@ Kimenő üzenetek típusainak enumerációja
 | SND_MESSAGE       | 0x57        | Egyszerű üzenet (a háló objektum `haFogad` eseményét hívja meg)                                       |
 | SND_COMMAND       | 0x52        | Végrehajtandó parancs (hibaüzenetet kap vissza, ha `Végrehajtható` nincs bejelölve a háló objektumon) |
 | SND_RESULT        | 0x4C        | Függvény visszatérési értéke (Imagine-beli `eredmény` megfelelője)                                    |
-| SND_JOIN          | 0x61        | Csatlakozási kérelem (használjuk a `logo_join` függvényt!)                                            |
-| SND_QUERY_CLIENTS | 0x55        | Kliensek nevének lekérdezése (használjuk a `logo_update_clients` függvényt!)                          |
+| SND_JOIN          | 0x61        | Csatlakozási kérelem (használjuk a `LogoClient::Join` függvényt!)                                            |
+| SND_QUERY_CLIENTS | 0x55        | Kliensek nevének lekérdezése (használjuk a `LogoClient::UpdateClients` függvényt!)                          |
 
 ### MessageTypeReceive
 
