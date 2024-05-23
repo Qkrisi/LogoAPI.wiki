@@ -298,8 +298,8 @@ Enumeration representing the types of incoming messages
 | RCV_MESSAGE | 0x77        | Standard message                                                    |
 | RCV_COMMAND | 0x72        | Command to execute                                              |
 | RCV_RESULT  | 0x6C        | Return value of a function (equivalent of the `output` command in Imagine) |
-| RCV_JOINED  | 0x62        | Client joined successfully (`logo_update` handles it)                         |
-| RCV_CLIENTS | 0x76        | Response to `SND_QUERY_CLIENTS` (`logo_update` handles it)               |
+| RCV_JOINED  | 0x62        | Client joined successfully (`LogoClient::Update` handles it)                         |
+| RCV_CLIENTS | 0x76        | Response to `SND_QUERY_CLIENTS` (`LogoClient::Update` handles it)               |
 
 
 ## Functions
